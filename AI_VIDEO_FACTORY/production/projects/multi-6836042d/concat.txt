@@ -1,5 +1,0 @@
-file 'C:/Users/mdini/Downloads/Video maker AI/AI_VIDEO_FACTORY/production/projects/multi-6836042d/cena_1_final.mp4'
-file 'C:/Users/mdini/Downloads/Video maker AI/AI_VIDEO_FACTORY/production/projects/multi-6836042d/cena_2_final.mp4'
-file 'C:/Users/mdini/Downloads/Video maker AI/AI_VIDEO_FACTORY/production/projects/multi-6836042d/cena_3_final.mp4'
-file 'C:/Users/mdini/Downloads/Video maker AI/AI_VIDEO_FACTORY/production/projects/multi-6836042d/cena_4_final.mp4'
-file 'C:/Users/mdini/Downloads/Video maker AI/AI_VIDEO_FACTORY/production/projects/multi-6836042d/cena_5_final.mp4'

@@ -6,7 +6,6 @@ Fábrica de vídeos multi-motor controlada pelo Claude Code: do briefing ao MP4,
 |---|---|
 | `AI_VIDEO_FACTORY/` | Motores e pipeline: roteador, **Video Engine Director**, agentes, adaptadores dos motores, QC, FFmpeg |
 | `AI-VIDEO-FACTORY/` | Camada de projetos isolados: `SYSTEM/` (scripts, templates, biblioteca low-poly, segurança), `PROJECTS/`, `SHARED_RESOURCES/`, `MANAGEMENT/` |
-| `FABRICA_AUTOMATICA/` | Primeira geração (pipeline só-Blender), preservada |
 
 ## Motores
 HyperFrames · Remotion · Collage B-Roll (vox-studio) · One Take · Lemo-Opuscar · **Low-Poly 3D (Three.js)** · Blender (opcional) · FFmpeg · Whisper local · edge-tts.
