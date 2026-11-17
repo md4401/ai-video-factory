@@ -1,0 +1,48 @@
+# segredos
+.env
+*.key
+# ambientes e dependencias (recriar com os passos do README)
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+models/
+# configuracao local do Claude Code
+.claude/
+# midia e saidas geradas
+*.mp4
+*.mp3
+*.wav
+*.mov
+*.webm
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.srt
+output/
+renders/
+logs/
+production/projects/
+narracoes/
+legendas/
+projetos_blender/
+videos_prontos/
+# motores de terceiros clonados / temporarios de render
+AI_VIDEO_FACTORY/engines/vox-studio/
+AI_VIDEO_FACTORY/engines/onetake_demo/c_*/
+AI_VIDEO_FACTORY/engines/lemo_demo/c_*/
+AI_VIDEO_FACTORY/engines/lemo_demo/out/
+AI_VIDEO_FACTORY/hyperframes/cena_*/
+AI_VIDEO_FACTORY/hyperframes/piloto/
+AI_VIDEO_FACTORY/remotion/out/
+# conteudo de videos (privado por projeto) e metadados locais
+AI-VIDEO-FACTORY/PROJECTS/*
+!AI-VIDEO-FACTORY/PROJECTS/.gitkeep
+AI-VIDEO-FACTORY/MANAGEMENT/registry.json
+AI-VIDEO-FACTORY/MANAGEMENT/painel.html
+AI-VIDEO-FACTORY/ARCHIVE/*
+!AI-VIDEO-FACTORY/ARCHIVE/.gitkeep
+# lixo do SO
+Thumbs.db
+.DS_Store

@@ -1,0 +1,4 @@
+file 'C:/Users/mdini/Downloads/Video maker AI/AI_VIDEO_FACTORY/production/projects/intelig-ncia-artificial-5bda4a/cena_1_final.mp4'
+file 'C:/Users/mdini/Downloads/Video maker AI/AI_VIDEO_FACTORY/production/projects/intelig-ncia-artificial-5bda4a/cena_2_final.mp4'
+file 'C:/Users/mdini/Downloads/Video maker AI/AI_VIDEO_FACTORY/production/projects/intelig-ncia-artificial-5bda4a/cena_3_final.mp4'
+file 'C:/Users/mdini/Downloads/Video maker AI/AI_VIDEO_FACTORY/production/projects/intelig-ncia-artificial-5bda4a/cena_4_final.mp4'

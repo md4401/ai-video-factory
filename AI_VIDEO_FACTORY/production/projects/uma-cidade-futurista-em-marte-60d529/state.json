@@ -1,0 +1,13 @@
+{
+ "plano": true,
+ "roteiro": true,
+ "arte": true,
+ "animacao": true,
+ "cena_1_dur": 7.12,
+ "cena_1": true,
+ "cena_2_dur": 7.86,
+ "cena_2": true,
+ "cena_3_dur": 6.67,
+ "cena_3": true,
+ "montagem": true
+}

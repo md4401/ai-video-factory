@@ -1,0 +1,18 @@
+{
+ "comp": "C:\\Users\\mdini\\Downloads\\Video maker AI\\AI_VIDEO_FACTORY\\engines\\onetake_demo\\comp.html",
+ "fps": 30,
+ "scale": 1,
+ "size": [
+  1920,
+  1080
+ ],
+ "shutter": 0,
+ "samples": 1,
+ "workers": 3,
+ "frames": 210,
+ "still_frames": 0,
+ "cut_frames": 0,
+ "captures": 210,
+ "seconds": 7.0,
+ "final": false
+}

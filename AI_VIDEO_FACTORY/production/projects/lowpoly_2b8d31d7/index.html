@@ -1,0 +1,8 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;background:#000;overflow:hidden}canvas{display:block;width:100vw;height:100vh}#ov{position:fixed;inset:0;pointer-events:none}
+.tx{position:absolute;left:50%;display:flex;align-items:center;gap:calc(var(--u)*18px);white-space:nowrap;font-family:'Arial Black',Impact,Arial,sans-serif;font-weight:900;
+ font-size:calc(var(--u)*118px);letter-spacing:.01em;text-transform:uppercase;-webkit-text-stroke:calc(var(--u)*14px) #111;paint-order:stroke fill;
+ text-shadow:0 calc(var(--u)*10px) 0 #111;transform-origin:50% 50%;opacity:0}
+.tx.topo{top:7%}.tx.meio{top:42%}.tx.baixo{top:74%}.tx i{display:block;width:calc(var(--u)*130px);height:calc(var(--u)*130px)}.tx svg{width:100%;height:100%}
+</style></head><body><canvas id="c"></canvas><div id="ov"></div>
+<script>window.SPEC={"dur": 4, "camera": {"tipo": "orbita", "a0": 0.2, "a1": 1.2, "r0": 14, "r1": 11, "h0": 6, "h1": 4, "alvo": [0, 1.6, 0]}, "objetos": [{"tipo": "ground"}, {"tipo": "house", "constroi": {"t0": 0.05, "dt": 0.12}}, {"tipo": "tree", "pos": [4, 0, 1]}, {"tipo": "car", "pos": [-8, 0, 5], "anda": {"t0": 0.3, "t1": 1, "de": [-8, 0, 5], "para": [8, 0, 5]}}], "textos": [{"texto": "Casa low-poly", "t": 0.05, "dur": 0.9, "pos": "topo", "cor": "#ffd400", "icone": "estrela"}]};</script><script type="module" src="runtime.js"></script></body></html>

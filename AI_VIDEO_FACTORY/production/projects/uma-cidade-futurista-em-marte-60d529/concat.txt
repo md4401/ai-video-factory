@@ -1,0 +1,3 @@
+file 'C:/Users/mdini/Downloads/Video maker AI/AI_VIDEO_FACTORY/production/projects/uma-cidade-futurista-em-marte-60d529/cena_1_final.mp4'
+file 'C:/Users/mdini/Downloads/Video maker AI/AI_VIDEO_FACTORY/production/projects/uma-cidade-futurista-em-marte-60d529/cena_2_final.mp4'
+file 'C:/Users/mdini/Downloads/Video maker AI/AI_VIDEO_FACTORY/production/projects/uma-cidade-futurista-em-marte-60d529/cena_3_final.mp4'

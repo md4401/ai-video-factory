@@ -1,0 +1,17 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>lemo demo</title>
+<style>html,body{margin:0;background:#0b0b10;overflow:hidden}canvas{display:block}</style></head><body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<script>
+const c=document.getElementById('c'),g=c.getContext('2d'),DUR=6;
+const ease=x=>x<0?0:x>1?1:x*x*(3-2*x);
+function noise(t){for(let i=0;i<900;i++){g.fillStyle=`rgba(255,255,255,${Math.abs(Math.sin(i*12.9898+Math.floor(t*24)*78.233))*0.05})`;g.fillRect((i*977)%1920,(i*613)%1080,2,2);}}
+window.render=t=>{
+ const grad=g.createLinearGradient(0,0,1920,1080); grad.addColorStop(0,'#0b0b10'); grad.addColorStop(1,`hsl(${220+t*10},45%,${14+t*2}%)`);
+ g.fillStyle=grad; g.fillRect(0,0,1920,1080);
+ // anel luminoso que expande (direcao de arte noir/tech)
+ for(let k=0;k<5;k++){const r=120+ease((t-k*.25)/2.2)*700; g.strokeStyle=`rgba(255,106,61,${0.5*(1-ease((t-k*.25)/2.2))})`; g.lineWidth=4; g.beginPath(); g.arc(960,540,r,0,7); g.stroke();}
+ const a=ease((t-.8)/.8); g.globalAlpha=a; g.fillStyle='#f4f1ea'; g.font='bold 120px Georgia'; g.textAlign='center';
+ g.fillText('LEMO-OPUSCAR',960,540+(1-a)*40); g.font='36px Arial'; g.fillStyle='#ff6a3d'; g.fillText('estilo cinematográfico · direção de arte em código',960,620); g.globalAlpha=1;
+ noise(t); return true;};
+window.READY=true; window.DUR=DUR;
+</script></body></html>

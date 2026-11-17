@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt"><head><meta charset="utf-8"><title>AI Video Factory · onetake demo</title>
+<style>
+:root{--bg:#0e1020;--ink:#f4f1ea;--accent:#ff6a3d}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:var(--bg)}
+body{font-family:Inter,system-ui,Arial,sans-serif;color:var(--ink)}
+.abs{position:absolute;left:0;right:0;text-align:center;will-change:transform,opacity}
+#w1{top:430px;font-size:72px;font-weight:500;letter-spacing:-.02em;white-space:nowrap}
+#w1 span{display:inline-block;margin:0 .14em}#w1 .hl{color:var(--accent)}
+#mark{top:380px;font-family:Georgia,serif;font-size:150px;white-space:nowrap}
+#mark span{display:inline-block;transform-origin:50% 88%}
+#tag{top:590px;font-size:36px;color:#b9b6c9}#tag b{color:var(--accent)}
+#stac{top:470px;font-size:90px;font-weight:800;letter-spacing:.03em;text-transform:uppercase}
+#end{position:absolute;inset:0;background:#05060d;display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-size:130px}
+</style></head><body>
+<div id="w1" class="abs"><span>Ideias</span><span>viram</span><span class="hl">vídeos.</span></div>
+<div id="mark" class="abs"></div><div id="tag" class="abs">do roteiro ao <b id="mv">MP4</b></div>
+<div id="stac" class="abs"></div><div id="end">AI Video Factory</div>
+<script src="motion.js"></script>
+<script>
+const FPS=30,DUR=7; window.__meta={dur:DUR,fps:FPS,w:1920,h:1080};
+const {sstep,ssstep,lerp}=OM; const $=id=>document.getElementById(id);
+const W1=[0.15,0.50,0.92],W1_OUT=2.0,MARK_IN=2.1,TAG_IN=2.9,STAC=[[4.4,'roteiro'],[4.7,'imagem'],[4.95,'voz'],[5.2,'vídeo']],STAC_END=5.9,END_T=5.9;
+const mk=$('mark'); const L=[...'ONE TAKE'].map(c=>{const s=document.createElement('span');s.innerHTML=c===' '?'&nbsp;':c;mk.appendChild(s);return s});
+function seek(t){
+ const o=sstep(W1_OUT,W1_OUT+.22,t); $('w1').style.opacity=1-o; $('w1').style.transform=`translateY(${-o*40}px)`;
+ [...$('w1').children].forEach((s,i)=>{const w=OM.wordRise(t,W1[i]);s.style.opacity=w.op;s.style.transform=`translateY(${w.y}px) scale(${w.s})`});
+ const vis=t>=MARK_IN&&t<STAC[0][0]-0.1; mk.style.opacity=vis?1:0;
+ L.forEach((s,i)=>{const d=OM.letterDrop(t,MARK_IN,i);s.style.opacity=d.op;s.style.transform=`translateY(${d.y}px) scale(${1+d.sq*.6},${1-d.sq})`});
+ const tg=OM.wordRise(t,TAG_IN,{zeta:.55,omega:20,dist:18}); $('tag').style.opacity=t<STAC[0][0]-0.1?tg.op:0; $('tag').style.transform=`translateY(${tg.y}px)`;
+ const w=OM.impact(t,TAG_IN+.12,{decay:7,omega:22,sqx:.16,sqy:.2}); $('mv').style.display='inline-block'; $('mv').style.transform=`scale(${w.sx},${w.sy})`;
+ const st=OM.staccato(t,STAC); $('stac').textContent=st.word; $('stac').style.opacity=(t>=STAC[0][0]&&t<STAC_END)?1:0;
+ $('end').style.opacity=t>=END_T?1:0; return Promise.resolve();
+}
+window.__seek=async t=>{await seek(t);return true};
+window.__ready=document.fonts.ready.then(()=>seek(0));
+</script></body></html>

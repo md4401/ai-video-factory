@@ -1,0 +1,68 @@
+{
+ "tema": "Uma cidade futurista em Marte",
+ "duracao_segundos": 20,
+ "estilo_visual": "cinematografico, sci-fi, cores quentes e neon",
+ "idioma": "pt-BR",
+ "narracao": "masculina",
+ "formato": "horizontal",
+ "qualidade": "baixa",
+ "pasta_destino": "",
+ "fps": 30,
+ "legendas": true,
+ "claude_modelo": "claude-sonnet-5-5",
+ "max_tentativas": 3,
+ "formatos": {
+  "horizontal": {
+   "res": [
+    1920,
+    1080
+   ],
+   "pasta": "horizontal"
+  },
+  "vertical": {
+   "res": [
+    1080,
+    1920
+   ],
+   "pasta": "vertical"
+  },
+  "shorts": {
+   "res": [
+    1080,
+    1920
+   ],
+   "pasta": "shorts",
+   "max_seg": 60
+  }
+ },
+ "qualidades": {
+  "baixa": {
+   "samples": 4,
+   "escala": 50
+  },
+  "media": {
+   "samples": 32,
+   "escala": 100
+  },
+  "alta": {
+   "samples": 96,
+   "escala": 100
+  }
+ },
+ "vozes": {
+  "pt-BR": {
+   "masculina": "pt-BR-AntonioNeural",
+   "feminina": "pt-BR-FranciscaNeural"
+  },
+  "en-US": {
+   "masculina": "en-US-GuyNeural",
+   "feminina": "en-US-JennyNeural"
+  },
+  "es-ES": {
+   "masculina": "es-ES-AlvaroNeural",
+   "feminina": "es-ES-ElviraNeural"
+  }
+ },
+ "volume_musica": 0.18,
+ "volume_sfx": 0.5
+}

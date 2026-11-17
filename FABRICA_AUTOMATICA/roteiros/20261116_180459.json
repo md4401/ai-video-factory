@@ -1,0 +1,125 @@
+{
+  "titulo": "Teste da fabrica",
+  "cenas": [
+    {
+      "narracao": "Hoje vamos falar sobre: Teste da fabrica.",
+      "luz": "dia",
+      "camera": "aproximar",
+      "objetos": [
+        {
+          "tipo": "esfera",
+          "cor": [
+            0.1,
+            0.4,
+            1
+          ],
+          "pos": [
+            0,
+            0,
+            1
+          ],
+          "escala": 1.2,
+          "animacao": "girar"
+        }
+      ],
+      "duracao": 3.0,
+      "ambiente": {
+        "cor_fundo": [
+          0.02,
+          0.03,
+          0.08
+        ],
+        "cor_chao": [
+          0.15,
+          0.15,
+          0.2
+        ]
+      }
+    },
+    {
+      "narracao": "Tudo comeca com uma ideia simples que muda a forma como vemos o mundo.",
+      "luz": "dramatica",
+      "camera": "orbita",
+      "objetos": [
+        {
+          "tipo": "cubo",
+          "cor": [
+            1,
+            0.3,
+            0.1
+          ],
+          "pos": [
+            -1.5,
+            0,
+            0.8
+          ],
+          "escala": 0.8,
+          "animacao": "pular"
+        },
+        {
+          "tipo": "cone",
+          "cor": [
+            0.2,
+            0.9,
+            0.4
+          ],
+          "pos": [
+            1.5,
+            0,
+            0.8
+          ],
+          "escala": 0.8,
+          "animacao": "girar"
+        }
+      ],
+      "duracao": 3.0,
+      "ambiente": {
+        "cor_fundo": [
+          0.02,
+          0.03,
+          0.08
+        ],
+        "cor_chao": [
+          0.15,
+          0.15,
+          0.2
+        ]
+      }
+    },
+    {
+      "narracao": "E agora voce ja sabe. Ate o proximo video!",
+      "luz": "suave",
+      "camera": "afastar",
+      "objetos": [
+        {
+          "tipo": "boneco",
+          "cor": [
+            1,
+            0.8,
+            0.2
+          ],
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "escala": 1,
+          "animacao": "pular"
+        }
+      ],
+      "duracao": 3.0,
+      "ambiente": {
+        "cor_fundo": [
+          0.02,
+          0.03,
+          0.08
+        ],
+        "cor_chao": [
+          0.15,
+          0.15,
+          0.2
+        ]
+      }
+    }
+  ]
+}

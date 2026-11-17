@@ -1,0 +1,25 @@
+{
+  "_nota": "Mapa categoria -> ferramentas/skills REALMENTE instaladas (status: ok=testado, instalada=skill carregada mas nao exercitada, pago=exige chave+autorizacao, ausente=nao instalado)",
+  "categorias": {
+    "geracao_video_ia":      {"gatilho": "realista|live.?action|text.?to.?video|veo|kling|seedance|runway", "ferramentas": ["runway(SDK)", "seedance(OpenRouter)"], "skills": ["video-gen-cost-gate", "video-prompt-dialects", "video-refs-continuity"], "status": "pago"},
+    "roteiro_storytelling":  {"gatilho": "roteiro|script|hist[oó]ria|storytelling|curta|filme", "skills": ["sw-workflow", "sw-story-structure", "sw-scene-craft", "sw-dialogue", "sw-premise-theme", "sw-character-conflict", "film-preprod"], "status": "instalada"},
+    "direcao_cinematografica": {"gatilho": "storyboard|cinematogr[aá]f|enquadramento|c[aâ]mera|planejamento", "skills": ["scenario-blender-previs-storyboard", "ccb-blender-cameras", "film-preprod", "ad-spot-preprod"], "status": "instalada"},
+    "imagens_personagens":   {"gatilho": "imagem|personagem|ilustra", "ferramentas": ["Blender (boneco/primitivas)"], "skills": ["scenario-blender-texturing-shading"], "status": "parcial: imagens por IA exigem servico pago (nenhum instalado)"},
+    "animacao_2d":           {"gatilho": "2d|desenho|anime|pixel|papel|giz|whiteboard|quadro", "ferramentas": ["HyperFrames"], "skills": ["anime-cel", "pixel-art", "paper-cutout", "crayon-storybook", "whiteboard"], "status": "ok(HyperFrames renderiza)"},
+    "animacao_3d":           {"gatilho": "3d|blender|cena|cidade|planeta", "ferramentas": ["Blender 4.5", "blender-mcp"], "skills": ["blender-film", "blender-production", "ccb-blender-animation", "scenario-blender-animation"], "status": "ok"},
+    "motion_graphics":       {"gatilho": "motion graphic|t[ií]tulo animad|logo|infogr[aá]fico|lower third", "ferramentas": ["Remotion", "HyperFrames"], "skills": ["remotion-best-practices", "motion-graphics", "hyperframes", "motion-doctrine"], "status": "ok"},
+    "edicao_automatica":     {"gatilho": "edit|montar|cortar|juntar", "ferramentas": ["FFmpeg", "ffmpeg-skill (42 tools)"], "skills": ["ffmpeg-skill", "editing-videos", "video-edit-edl"], "status": "ok"},
+    "cortes_inteligentes":   {"gatilho": "melhores momentos|highlights|cortes|clip", "ferramentas": ["ffmpeg-skill scenes.py --highlights (proxy de audio/duracao)", "Whisper"], "skills": ["ffmpeg-skill", "vid-reel-editor"], "status": "instalada (ranking por audio/duracao, nao por conteudo)"},
+    "legendas":              {"gatilho": "legend|subtitle|caption|transcri", "ferramentas": ["faster-whisper", "FFmpeg"], "skills": ["remotion-captions", "talking-head-recut", "ffmpeg-skill"], "status": "ok"},
+    "narracao_voz":          {"gatilho": "narra|voz|locu", "ferramentas": ["edge-tts (gratis, online)", "ElevenLabs (pago)"], "skills": ["spot-audio-assembly", "hyperframes-audio"], "status": "ok (edge-tts)"},
+    "musica_sfx":            {"gatilho": "m[uú]sica|trilha|efeito sonoro|sfx", "ferramentas": ["trilha sintetizada local (FFmpeg)", "ElevenLabs sfx (pago)"], "skills": ["mastering-audio", "media-use"], "status": "ok (sintetizada); musica por IA nao instalada (ACE-Step exige GPU)"},
+    "sincronizacao_av":      {"gatilho": "sincroniz|lip|dessincron", "ferramentas": ["ffmpeg-skill sync.py (drift)"], "skills": ["ffmpeg-skill", "spot-audio-assembly"], "status": "instalada"},
+    "transicoes_vfx":        {"gatilho": "transi[cç][aã]o|efeito visual|vfx", "ferramentas": ["FFmpeg xfade", "HyperFrames"], "skills": ["motion-doctrine", "seam-craft", "hyperframes-animation", "hyperframes-registry"], "status": "instalada"},
+    "color_grading":         {"gatilho": "color|cor|lut|grade|film look", "ferramentas": ["FFmpeg lut3d/eq/curves", "ffmpeg-skill"], "skills": ["video-finish", "ffmpeg-skill", "scenario-blender-lighting-rendering"], "status": "instalada"},
+    "render_exportacao":     {"gatilho": "render|export", "ferramentas": ["Blender", "Remotion", "HyperFrames", "FFmpeg"], "skills": ["video-finish-qc", "ffmpeg-skill", "remotion-render"], "status": "ok"},
+    "youtube_longo":         {"gatilho": "youtube|longo|podcast|tutorial", "skills": ["vid-youtube-editor", "editing-videos", "explainer-video"], "status": "instalada"},
+    "reels_tiktok_shorts":   {"gatilho": "reels?|tiktok|shorts?|vertical", "ferramentas": ["FFmpeg vertical", "HyperFrames"], "skills": ["vid-reel-editor", "ffmpeg-skill"], "status": "ok (reenquadramento + legenda)"},
+    "anuncios_comerciais":   {"gatilho": "an[uú]ncio|comercial|propaganda|promo|lan[cç]amento", "skills": ["product-launch-video", "ad-spot-preprod", "video-finish-qc"], "status": "instalada"},
+    "automacao_pipeline":    {"gatilho": "pipeline|automa", "ferramentas": ["ai_video_factory.py (roteador)"], "skills": ["hyperframes", "ai-video"], "status": "ok"}
+  }
+}
